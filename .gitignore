@@ -1,0 +1,5 @@
+*.env
+*.crdownload
+config.py
+token.txt
+API_KEY*
